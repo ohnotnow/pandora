@@ -84,19 +84,7 @@ The tools Claude can use are listed in the `allowedTools` map in `sentry.go`. To
 
 ## Contributing
 
-Fork or clone the repo, run `go mod download`, make your change and run the tests:
-
-```bash
-go test ./...
-```
-
-There's also a test that connects to the real Sentry MCP server. It reads `SENTRY_AUTH_TOKEN` (and `SENTRY_ORG_SLUG`, if set) from `.env`:
-
-```bash
-PANDORA_LIVE=1 go test -run Live ./...
-```
-
-Pull requests are welcome.
+Please feel free to post issues to discuss bugs or feature requests.  Don't send any PR's though - I'd rather work through the code changes locally.
 
 ## Licence
 
