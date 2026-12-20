@@ -3,7 +3,7 @@ module github.com/ohnotnow/pandora
 go 1.27.5
 
 require (
-	github.com/anthropics/anthropic-sdk-go/v2 v2.18.0
+	github.com/anthropics/anthropic-sdk-go/v2 v2.21.0
 	github.com/bwmarrin/discordgo v0.29.0
 	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
